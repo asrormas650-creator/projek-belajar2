@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,7 +10,9 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap"
+    rel="stylesheet">
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
   <!-- Canvas Confetti CDN -->
@@ -48,9 +51,12 @@
       body * {
         visibility: hidden;
       }
-      #poster-print-area, #poster-print-area * {
+
+      #poster-print-area,
+      #poster-print-area * {
         visibility: visible;
       }
+
       #poster-print-area {
         position: absolute;
         left: 0;
@@ -60,24 +66,28 @@
         box-shadow: none !important;
         border-radius: 0 !important;
       }
+
       .no-print {
         display: none !important;
       }
     }
+
     .custom-gradient-bg {
       background: radial-gradient(circle at 10% 20%, rgba(34, 197, 94, 0.08) 0%, transparent 40%),
-                  radial-gradient(circle at 90% 80%, rgba(245, 158, 11, 0.08) 0%, transparent 40%),
-                  #f8fafc;
+        radial-gradient(circle at 90% 80%, rgba(245, 158, 11, 0.08) 0%, transparent 40%),
+        #f8fafc;
     }
   </style>
 </head>
+
 <body class="custom-gradient-bg text-slate-800 antialiased font-sans selection:bg-brand-500 selection:text-white">
 
   <!-- NAVBAR -->
   <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200/80 transition-all">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
       <a href="#" class="flex items-center gap-2.5 group">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-700 to-brand-500 flex items-center justify-center text-white shadow-md shadow-brand-500/20 group-hover:scale-105 transition-transform">
+        <div
+          class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-700 to-brand-500 flex items-center justify-center text-white shadow-md shadow-brand-500/20 group-hover:scale-105 transition-transform">
           <i data-lucide="graduation-cap" class="w-5 h-5"></i>
         </div>
         <div>
@@ -96,11 +106,13 @@
 
       <!-- Action Button -->
       <div class="flex items-center gap-3">
-        <button onclick="triggerConfetti()" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition-all border border-emerald-200">
+        <button onclick="triggerConfetti()"
+          class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition-all border border-emerald-200">
           <i data-lucide="sparkles" class="w-4 h-4 text-emerald-600"></i>
-          Rayakan Bersama
+          Suprize
         </button>
-        <a href="#poster" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-brand-600 hover:bg-brand-700 text-white shadow-md shadow-brand-600/20 hover:shadow-lg transition-all">
+        <a href="#poster"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold bg-brand-600 hover:bg-brand-700 text-white shadow-md shadow-brand-600/20 hover:shadow-lg transition-all">
           <i data-lucide="image" class="w-4 h-4"></i>
           Lihat Poster
         </a>
@@ -114,7 +126,8 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         <!-- Hero Text -->
         <div class="lg:col-span-7 text-center lg:text-left space-y-6">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-semibold">
+          <div
+            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-semibold">
             <i data-lucide="award" class="w-4 h-4 text-amber-600"></i>
             Peringatan 25 November • Hari Guru Nasional
           </div>
@@ -125,14 +138,17 @@
             </span>
           </h1>
           <p class="text-base sm:text-lg text-slate-600 max-w-xl mx-auto lg:mx-0 leading-relaxed">
-            Dedikasi, kesabaran, dan ketulusanmu telah menyalakan lentera ilmu di setiap langkah kami. Mari bersama apresiasi guru-guru hebat di seluruh penjuru negeri.
+            Dedikasi, kesabaran, dan ketulusanmu telah menyalakan lentera ilmu di setiap langkah kami. Mari bersama
+            apresiasi guru-guru hebat di seluruh penjuru negeri.
           </p>
           <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-            <a href="#poster" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold bg-brand-600 text-white hover:bg-brand-700 shadow-lg shadow-brand-600/30 transition-all transform hover:-translate-y-0.5">
+            <a href="#poster"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold bg-brand-600 text-white hover:bg-brand-700 shadow-lg shadow-brand-600/30 transition-all transform hover:-translate-y-0.5">
               <i data-lucide="eye" class="w-5 h-5"></i>
               Lihat Poster Digital
             </a>
-            <a href="#pesan" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold bg-white text-slate-700 hover:text-brand-600 hover:bg-slate-50 border border-slate-200/80 shadow-sm transition-all">
+            <a href="#pesan"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold bg-white text-slate-700 hover:text-brand-600 hover:bg-slate-50 border border-slate-200/80 shadow-sm transition-all">
               <i data-lucide="heart" class="w-5 h-5 text-rose-500"></i>
               Tulis Ucapan Terima Kasih
             </a>
@@ -159,7 +175,9 @@
         <div class="lg:col-span-5 flex justify-center">
           <div class="relative w-full max-w-md">
             <!-- Glow background decor -->
-            <div class="absolute -inset-1.5 bg-gradient-to-r from-brand-500 to-amber-500 rounded-3xl blur-xl opacity-30 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-pulse"></div>
+            <div
+              class="absolute -inset-1.5 bg-gradient-to-r from-brand-500 to-amber-500 rounded-3xl blur-xl opacity-30 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-pulse">
+            </div>
 
             <!-- Mini Preview Card -->
             <div class="relative bg-white p-6 rounded-2xl shadow-xl border border-slate-100 space-y-4">
@@ -170,10 +188,14 @@
                 </div>
                 <span class="px-2 py-0.5 text-[10px] font-bold bg-amber-100 text-amber-800 rounded-full">Spesial</span>
               </div>
-              <div class="aspect-[4/5] bg-gradient-to-b from-brand-900 via-emerald-800 to-slate-900 rounded-xl p-5 text-white flex flex-col justify-between shadow-inner relative overflow-hidden">
+              <div
+                class="aspect-[4/5] bg-gradient-to-b from-brand-900 via-emerald-800 to-slate-900 rounded-xl p-5 text-white flex flex-col justify-between shadow-inner relative overflow-hidden">
                 <!-- Decorative subtle shapes -->
-                <div class="absolute top-0 right-0 w-32 h-32 bg-amber-400/20 rounded-full blur-2xl pointer-events-none"></div>
-                <div class="absolute -bottom-4 -left-4 w-32 h-32 bg-emerald-400/20 rounded-full blur-2xl pointer-events-none"></div>
+                <div class="absolute top-0 right-0 w-32 h-32 bg-amber-400/20 rounded-full blur-2xl pointer-events-none">
+                </div>
+                <div
+                  class="absolute -bottom-4 -left-4 w-32 h-32 bg-emerald-400/20 rounded-full blur-2xl pointer-events-none">
+                </div>
 
                 <div class="flex justify-between items-start">
                   <span class="text-amber-300 text-xs font-bold tracking-widest uppercase">25 November</span>
@@ -185,7 +207,8 @@
                     <i data-lucide="graduation-cap" class="w-8 h-8 text-amber-300"></i>
                   </div>
                   <h3 class="font-serif text-2xl font-bold tracking-wide">Selamat Hari Guru</h3>
-                  <p class="text-xs text-emerald-100 italic">"Guru adalah lentera di tengah kegelapan, penuntun jalan masa depan."</p>
+                  <p class="text-xs text-emerald-100 italic">"Guru adalah lentera di tengah kegelapan, penuntun jalan
+                    masa depan."</p>
                 </div>
 
                 <div class="text-center border-t border-white/15 pt-3">
@@ -209,26 +232,36 @@
   <section id="poster" class="py-16 bg-white border-y border-slate-200/80">
     <div class="max-w-5xl mx-auto px-4 sm:px-6">
       <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
-        <span class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-3 py-1 rounded-full border border-brand-200">Karya Desain Poster</span>
+        <span
+          class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-3 py-1 rounded-full border border-brand-200">Karya
+          Desain Poster</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Poster Hari Guru Nasional</h2>
         <p class="text-slate-600 text-sm sm:text-base">
-          Desain poster siap pakai untuk dicetak, dibagikan di media sosial, atau digunakan pada acara peringatan Hari Guru.
+          Desain poster siap pakai untuk dicetak, dibagikan di media sosial, atau digunakan pada acara peringatan Hari
+          Guru.
         </p>
       </div>
 
       <!-- Action Toolbar -->
-      <div class="flex flex-wrap items-center justify-between gap-4 mb-8 bg-slate-50 p-4 rounded-2xl border border-slate-200/80 no-print">
+      <div
+        class="flex flex-wrap items-center justify-between gap-4 mb-8 bg-slate-50 p-4 rounded-2xl border border-slate-200/80 no-print">
         <div class="flex items-center gap-2 text-sm text-slate-600">
           <i data-lucide="palette" class="w-4 h-4 text-brand-600"></i>
           <span class="font-medium">Pilihan Tema Poster:</span>
-          <button onclick="setPosterTheme('emerald')" id="btn-theme-emerald" class="px-2.5 py-1 text-xs rounded-lg font-semibold bg-emerald-700 text-white border border-emerald-800 shadow-sm transition">Klasik Hijau</button>
-          <button onclick="setPosterTheme('navy')" id="btn-theme-navy" class="px-2.5 py-1 text-xs rounded-lg font-semibold bg-slate-200 text-slate-700 hover:bg-slate-300 transition">Modern Biru/Navy</button>
+          <button onclick="setPosterTheme('emerald')" id="btn-theme-emerald"
+            class="px-2.5 py-1 text-xs rounded-lg font-semibold bg-emerald-700 text-white border border-emerald-800 shadow-sm transition">Klasik
+            Hijau</button>
+          <button onclick="setPosterTheme('navy')" id="btn-theme-navy"
+            class="px-2.5 py-1 text-xs rounded-lg font-semibold bg-slate-200 text-slate-700 hover:bg-slate-300 transition">Modern
+            Biru/Navy</button>
         </div>
         <div class="flex items-center gap-2">
-          <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-xl bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 shadow-sm transition">
+          <button onclick="window.print()"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-xl bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 shadow-sm transition">
             <i data-lucide="printer" class="w-4 h-4"></i> Cetak Poster
           </button>
-          <button onclick="sharePoster()" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-xl bg-brand-600 text-white hover:bg-brand-700 shadow-sm transition">
+          <button onclick="sharePoster()"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-xl bg-brand-600 text-white hover:bg-brand-700 shadow-sm transition">
             <i data-lucide="share-2" class="w-4 h-4"></i> Bagikan
           </button>
         </div>
@@ -237,38 +270,55 @@
       <!-- THE POSTER CANVASES / CARDS -->
       <div class="flex justify-center">
         <!-- POSTER ELEMENT (A4 RATIO PROPORTIONS) -->
-        <div id="poster-print-area" class="w-full max-w-2xl bg-gradient-to-b from-[#064e3b] via-[#047857] to-[#022c22] rounded-3xl p-8 sm:p-14 text-white shadow-2xl relative overflow-hidden transition-all duration-500 border-4 border-amber-400/40">
+        <div id="poster-print-area"
+          class="w-full max-w-2xl bg-gradient-to-b from-[#064e3b] via-[#047857] to-[#022c22] rounded-3xl p-8 sm:p-14 text-white shadow-2xl relative overflow-hidden transition-all duration-500 border-4 border-amber-400/40">
 
           <!-- Background Decorative Elements -->
-          <div class="absolute -top-16 -right-16 w-64 h-64 bg-amber-400/15 rounded-full blur-3xl pointer-events-none"></div>
-          <div class="absolute -bottom-16 -left-16 w-64 h-64 bg-emerald-400/20 rounded-full blur-3xl pointer-events-none"></div>
-          
+          <div class="absolute -top-16 -right-16 w-64 h-64 bg-amber-400/15 rounded-full blur-3xl pointer-events-none">
+          </div>
+          <div
+            class="absolute -bottom-16 -left-16 w-64 h-64 bg-emerald-400/20 rounded-full blur-3xl pointer-events-none">
+          </div>
+
           <!-- Geometric Corner Ornaments -->
-          <div class="absolute top-4 left-4 w-12 h-12 border-t-2 border-l-2 border-amber-300/60 rounded-tl-xl pointer-events-none"></div>
-          <div class="absolute top-4 right-4 w-12 h-12 border-t-2 border-r-2 border-amber-300/60 rounded-tr-xl pointer-events-none"></div>
-          <div class="absolute bottom-4 left-4 w-12 h-12 border-b-2 border-l-2 border-amber-300/60 rounded-bl-xl pointer-events-none"></div>
-          <div class="absolute bottom-4 right-4 w-12 h-12 border-b-2 border-r-2 border-amber-300/60 rounded-br-xl pointer-events-none"></div>
+          <div
+            class="absolute top-4 left-4 w-12 h-12 border-t-2 border-l-2 border-amber-300/60 rounded-tl-xl pointer-events-none">
+          </div>
+          <div
+            class="absolute top-4 right-4 w-12 h-12 border-t-2 border-r-2 border-amber-300/60 rounded-tr-xl pointer-events-none">
+          </div>
+          <div
+            class="absolute bottom-4 left-4 w-12 h-12 border-b-2 border-l-2 border-amber-300/60 rounded-bl-xl pointer-events-none">
+          </div>
+          <div
+            class="absolute bottom-4 right-4 w-12 h-12 border-b-2 border-r-2 border-amber-300/60 rounded-br-xl pointer-events-none">
+          </div>
 
           <!-- Poster Header -->
           <div class="text-center relative z-10 space-y-2 mb-8">
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-amber-400/40 text-amber-300 text-xs sm:text-sm font-bold tracking-widest uppercase">
+            <div
+              class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-amber-400/40 text-amber-300 text-xs sm:text-sm font-bold tracking-widest uppercase">
               <i data-lucide="sparkles" class="w-4 h-4 text-amber-300"></i>
               25 NOVEMBER 2026
             </div>
-            <p class="text-emerald-200 text-xs sm:text-sm tracking-wider uppercase font-semibold">Peringatan Nasional</p>
+            <p class="text-emerald-200 text-xs sm:text-sm tracking-wider uppercase font-semibold">Peringatan Nasional
+            </p>
           </div>
 
           <!-- Central Graphic / Illustration -->
           <div class="relative z-10 my-6 text-center">
             <div class="relative inline-block">
               <!-- Glow behind emblem -->
-              <div class="w-32 h-32 sm:w-40 sm:h-40 mx-auto rounded-full bg-gradient-to-tr from-amber-400 to-yellow-200 p-1 shadow-xl shadow-amber-500/20 flex items-center justify-center">
-                <div class="w-full h-full rounded-full bg-slate-900/80 backdrop-blur-md flex flex-col items-center justify-center text-amber-300 gap-1 border border-white/20">
+              <div
+                class="w-32 h-32 sm:w-40 sm:h-40 mx-auto rounded-full bg-gradient-to-tr from-amber-400 to-yellow-200 p-1 shadow-xl shadow-amber-500/20 flex items-center justify-center">
+                <div
+                  class="w-full h-full rounded-full bg-slate-900/80 backdrop-blur-md flex flex-col items-center justify-center text-amber-300 gap-1 border border-white/20">
                   <i data-lucide="graduation-cap" class="w-14 h-14 sm:w-16 sm:h-16 text-amber-300"></i>
                   <span class="text-[10px] tracking-widest uppercase font-bold text-amber-200">GURU HEBAT</span>
                 </div>
               </div>
-              <div class="absolute -bottom-2 -right-2 bg-emerald-500 text-white rounded-full p-2 border-2 border-slate-900 shadow-md">
+              <div
+                class="absolute -bottom-2 -right-2 bg-emerald-500 text-white rounded-full p-2 border-2 border-slate-900 shadow-md">
                 <i data-lucide="book-open" class="w-5 h-5"></i>
               </div>
             </div>
@@ -284,12 +334,14 @@
             </p>
             <div class="w-24 h-1 bg-gradient-to-r from-transparent via-amber-400 to-transparent mx-auto my-3"></div>
             <p class="text-xs sm:text-base text-emerald-100 max-w-lg mx-auto font-normal leading-relaxed italic">
-              "Ilmu yang kau tanamkan adalah pelita abadi. Kesabaranmu membentuk asa dan membimbing generasi mewujudkan mimpi demi kemajuan bangsa."
+              "Ilmu yang kau tanamkan adalah pelita abadi. Kesabaranmu membentuk asa dan membimbing generasi mewujudkan
+              mimpi demi kemajuan bangsa."
             </p>
           </div>
 
           <!-- Poster Footer Information -->
-          <div class="relative z-10 mt-10 pt-6 border-t border-emerald-400/25 flex flex-col sm:flex-row items-center justify-between text-xs text-emerald-200 gap-3">
+          <div
+            class="relative z-10 mt-10 pt-6 border-t border-emerald-400/25 flex flex-col sm:flex-row items-center justify-between text-xs text-emerald-200 gap-3">
             <div class="flex items-center gap-2">
               <i data-lucide="heart" class="w-4 h-4 text-rose-400 fill-rose-400"></i>
               <span>Dihargai dengan Cinta & Hormat</span>
@@ -308,7 +360,9 @@
   <section id="pesan" class="py-16 bg-slate-50">
     <div class="max-w-5xl mx-auto px-4 sm:px-6">
       <div class="text-center max-w-xl mx-auto mb-10 space-y-2">
-        <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-100 px-3 py-1 rounded-full">Apresiasi Siswa</span>
+        <span
+          class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-100 px-3 py-1 rounded-full">Apresiasi
+          Siswa</span>
         <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Dinding Ucapan untuk Guru</h2>
         <p class="text-slate-600 text-sm">
           Tinggalkan sepatah kata atau ucapan terima kasih untuk gurumu. Pesanmu akan langsung tampil di sini!
@@ -325,17 +379,22 @@
           <form id="form-ucapan" onsubmit="submitUcapan(event)" class="space-y-4">
             <div>
               <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Kamu</label>
-              <input type="text" id="input-nama" required placeholder="Contoh: Rian / Siswa Kelas 12" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition">
+              <input type="text" id="input-nama" required placeholder="Contoh: Rian / Siswa Kelas 12"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition">
             </div>
             <div>
               <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Guru / Guru Favorit</label>
-              <input type="text" id="input-guru" required placeholder="Contoh: Ibu Rahma, M.Pd" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition">
+              <input type="text" id="input-guru" required placeholder="Contoh: Ibu Rahma, M.Pd"
+                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition">
             </div>
             <div>
               <label class="block text-xs font-semibold text-slate-700 mb-1">Pesan / Ucapan</label>
-              <textarea id="input-pesan" required rows="3" placeholder="Tuliskan ucapan terima kasih, kesan, atau doa terbaikmu..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition resize-none"></textarea>
+              <textarea id="input-pesan" required rows="3"
+                placeholder="Tuliskan ucapan terima kasih, kesan, atau doa terbaikmu..."
+                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition resize-none"></textarea>
             </div>
-            <button type="submit" class="w-full py-3 px-4 rounded-xl font-semibold bg-brand-600 hover:bg-brand-700 text-white shadow-md shadow-brand-600/20 transition-all flex items-center justify-center gap-2 text-sm">
+            <button type="submit"
+              class="w-full py-3 px-4 rounded-xl font-semibold bg-brand-600 hover:bg-brand-700 text-white shadow-md shadow-brand-600/20 transition-all flex items-center justify-center gap-2 text-sm">
               <i data-lucide="send" class="w-4 h-4"></i>
               Kirimkan Ucapan
             </button>
@@ -349,32 +408,39 @@
               <i data-lucide="message-square-heart" class="w-4 h-4 text-rose-500"></i>
               Pesan Terbaru
             </h3>
-            <span id="counter-ucapan" class="text-xs text-slate-500 bg-slate-200/60 px-2.5 py-1 rounded-full font-medium">3 Pesan</span>
+            <span id="counter-ucapan"
+              class="text-xs text-slate-500 bg-slate-200/60 px-2.5 py-1 rounded-full font-medium">3 Pesan</span>
           </div>
           <div id="container-ucapan" class="space-y-3.5 max-h-[460px] overflow-y-auto pr-1">
             <!-- Default cards -->
             <div class="p-4 bg-white rounded-xl border border-slate-200/80 shadow-sm transition hover:shadow-md">
               <div class="flex items-center justify-between mb-1.5">
-                <div class="font-bold text-slate-900 text-sm">Budi Santoso</div>
-                <span class="text-[11px] text-brand-700 bg-brand-50 px-2 py-0.5 rounded-full font-medium">Untuk: Pak Hendra</span>
+                <div class="font-bold text-slate-900 text-sm">Budi Wijaya</div>
+                <span class="text-[11px] text-brand-700 bg-brand-50 px-2 py-0.5 rounded-full font-medium">Untuk: Pak
+                  Hendra</span>
               </div>
-              <p class="text-slate-600 text-xs sm:text-sm">"Terima kasih atas bimbingan Bapak selama ini dalam mengajarkan kami tidak hanya materi pelajaran, tapi juga budi pekerti yang luhur."</p>
+              <p class="text-slate-600 text-xs sm:text-sm">"Terima kasih atas bimbingan Bapak selama ini dalam
+                mengajarkan kami tidak hanya materi pelajaran, tapi juga budi pekerti yang luhur."</p>
             </div>
 
             <div class="p-4 bg-white rounded-xl border border-slate-200/80 shadow-sm transition hover:shadow-md">
               <div class="flex items-center justify-between mb-1.5">
                 <div class="font-bold text-slate-900 text-sm">Siti Aisyah</div>
-                <span class="text-[11px] text-brand-700 bg-brand-50 px-2 py-0.5 rounded-full font-medium">Untuk: Ibu Marlina</span>
+                <span class="text-[11px] text-brand-700 bg-brand-50 px-2 py-0.5 rounded-full font-medium">Untuk: Ibu
+                  Marlina</span>
               </div>
-              <p class="text-slate-600 text-xs sm:text-sm">"Ibu adalah inspirasi terbesar saya untuk terus pantang menyerah dalam belajar matematika. Selamat Hari Guru!"</p>
+              <p class="text-slate-600 text-xs sm:text-sm">"Ibu adalah inspirasi terbesar saya untuk terus pantang
+                menyerah dalam belajar matematika. Selamat Hari Guru!"</p>
             </div>
 
             <div class="p-4 bg-white rounded-xl border border-slate-200/80 shadow-sm transition hover:shadow-md">
               <div class="flex items-center justify-between mb-1.5">
                 <div class="font-bold text-slate-900 text-sm">Alumni 2024</div>
-                <span class="text-[11px] text-brand-700 bg-brand-50 px-2 py-0.5 rounded-full font-medium">Untuk: Semua Guru</span>
+                <span class="text-[11px] text-brand-700 bg-brand-50 px-2 py-0.5 rounded-full font-medium">Untuk: Semua
+                  Guru</span>
               </div>
-              <p class="text-slate-600 text-xs sm:text-sm">"Doa kami selalu menyertai Bapak dan Ibu Guru di manapun berada. Terima kasih telah membimbing kami menjadi pribadi yang lebih baik."</p>
+              <p class="text-slate-600 text-xs sm:text-sm">"Doa kami selalu menyertai Bapak dan Ibu Guru di manapun
+                berada. Terima kasih telah membimbing kami menjadi pribadi yang lebih baik."</p>
             </div>
           </div>
         </div>
@@ -392,7 +458,8 @@
           </div>
           <h4 class="font-bold text-slate-900 text-base">Penuntun Arah</h4>
           <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            Guru bukan sekadar mengajar kurikulum, melainkan menuntun karakter dan moral generasi penerus bangsa menuju masa depan cerah.
+            Guru bukan sekadar mengajar kurikulum, melainkan menuntun karakter dan moral generasi penerus bangsa menuju
+            masa depan cerah.
           </p>
         </div>
 
@@ -402,7 +469,8 @@
           </div>
           <h4 class="font-bold text-slate-900 text-base">Lentera Pengetahuan</h4>
           <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            Dari ketidaktahuan menjadi pemahaman. Menyalakan rasa ingin tahu dan semangat berinovasi dalam menghadapi tantangan zaman.
+            Dari ketidaktahuan menjadi pemahaman. Menyalakan rasa ingin tahu dan semangat berinovasi dalam menghadapi
+            tantangan zaman.
           </p>
         </div>
 
@@ -412,7 +480,8 @@
           </div>
           <h4 class="font-bold text-slate-900 text-base">Ketulusan Abadi</h4>
           <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            Pengorbanan waktu, tenaga, dan kesabaran tanpa pamrih yang menjadi pondasi kokoh bagi kemajuan peradaban manusia.
+            Pengorbanan waktu, tenaga, dan kesabaran tanpa pamrih yang menjadi pondasi kokoh bagi kemajuan peradaban
+            manusia.
           </p>
         </div>
       </div>
@@ -513,4 +582,5 @@
     }
   </script>
 </body>
+
 </html>
